@@ -48,7 +48,7 @@ Market-based Scope 2 is also 9,227 tCO₂e, assuming no energy certificates or s
 
 | File | Content |
 |---|---|
-| [Scoping document](GreenAtlas_GHG_Inventory_Scoping_Document.docx) | Boundaries, sources and Scope 3 screening |
+| [Scoping document](GreenAtlas_GHG_Scoping_Document.pdf) | Boundaries, sources and Scope 3 screening |
 | [Excel workbook](Green_Atlas-data.xlsx) | Raw and clean data, quality log, emission factors |
 | [Power BI report](Green_atlas_ghg.pbix) | Data model and dashboard |
 
