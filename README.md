@@ -52,4 +52,4 @@ Market-based Scope 2 is also 9,227 tCO₂e, assuming no energy certificates or s
 | [Excel workbook](Green_Atlas-data.xlsx) | Raw and clean data, quality log, emission factors |
 | [Power BI report](Green_atlas_ghg.pbix) | Data model and dashboard |
 
-**Author:** Basma, Master’s student in Biotechnology, Ecology and Plant Resource Valorisation, FSDM
+**Author:** Basma
