@@ -12,7 +12,7 @@ From messy operational records to an emissions inventory and Power BI dashboard 
 |---|---|---|---|
 | **10,169 tCO₂e** | 942 tCO₂e (9%) | 9,227 tCO₂e (91%) | about 10% |
 
-Market-based Scope 2 is also 9,227 tCO₂e, assuming no energy certificates or supplier contracts. No residual-mix factor was identified for Morocco.
+Market-based Scope 2 emissions were not calculated due to the absence of qualifying contractual instruments and an identified residual-mix emission factor.
 
 - **Electricity drives the footprint** (91%), followed by natural gas (8%).
 - **Kenitra is the priority site** with 58% of emissions, ahead of Fès (28%), Tangier (11%) and Mohammedia (3%).
