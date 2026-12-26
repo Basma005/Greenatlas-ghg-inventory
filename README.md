@@ -4,7 +4,7 @@ From messy operational records to an emissions inventory and Power BI dashboard 
 
 > **Simulated case study.** GreenAtlas is not a real company. The data is synthetic and AI-assisted, and the results are not a verified inventory.
 
-![GreenAtlas dashboard](images/dashboard.png) 
+![GreenAtlas dashboard](Green_atlas_dashboard.png) 
 
 ## Key results
 
